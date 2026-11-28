@@ -1,4 +1,6 @@
 ﻿using HarmonyLib;
+using PetCarrier.Crate;
+using PetCarrier.Creature;
 
 namespace PetCarrier.Patches
 {

@@ -2,7 +2,7 @@
 using System.Reflection;
 using UnityEngine;
 
-namespace PetCarrier
+namespace PetCarrier.Crate
 {
     internal static class CrateResources
     {

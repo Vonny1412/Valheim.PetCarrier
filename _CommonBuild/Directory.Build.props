@@ -5,6 +5,7 @@
     <!-- <TargetFramework>netstandard2.1</TargetFramework> -->
     <TargetFramework>net48</TargetFramework>
     <LangVersion>9</LangVersion>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     
     <GenerateDependencyFile>false</GenerateDependencyFile>
 		<GenerateRuntimeConfigurationFiles>false</GenerateRuntimeConfigurationFiles>

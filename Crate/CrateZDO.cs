@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Globalization;
 using UnityEngine;
 
-namespace PetCarrier
+namespace PetCarrier.Crate
 {
     internal static class CrateZDO
     {
@@ -35,10 +35,11 @@ namespace PetCarrier
             { "LeashMe_packOwner".GetStableHashCode(), 0L }
         };
 
-        private static bool HasForbiddenData<T>(List<KeyValuePair<int, T>> entries)
+        private static bool HasForbiddenData<T>(FastIterableKeyValues<int, T> entries)
         {
-            foreach (var entry in entries)
+            for (int i = 0; i < entries.Count; i++)
             {
+                var entry = entries[i];
                 if (ForbiddenHashes.TryGetValue(entry.Key, out object emptyValue) && emptyValue is T expected && !EqualityComparer<T>.Default.Equals(entry.Value, expected))
                 {
                     return true;
@@ -99,12 +100,12 @@ namespace PetCarrier
             }
         }
 
-        private static void FilterZDOData<T>(Dictionary<string, string> data, List<KeyValuePair<int, T>> entries)
+        private static void FilterZDOData<T>(Dictionary<string, string> data, FastIterableKeyValues<int, T> entries)
         {
             string type = typeof(T).Name;
-
-            foreach (var entry in entries)
+            for (int i = 0; i < entries.Count; i++)
             {
+                var entry = entries[i];
                 if (ExcludedHashes.Contains(entry.Key))
                 {
                     continue;

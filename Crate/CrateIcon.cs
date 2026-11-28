@@ -2,7 +2,7 @@
 using System.IO;
 using UnityEngine;
 
-namespace PetCarrier
+namespace PetCarrier.Crate
 {
     internal static class CrateIcon
     {

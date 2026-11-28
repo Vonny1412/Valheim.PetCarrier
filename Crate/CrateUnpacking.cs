@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace PetCarrier
+namespace PetCarrier.Crate
 {
     internal static class CrateUnpacking
     {

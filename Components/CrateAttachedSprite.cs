@@ -1,4 +1,6 @@
-﻿using UnityEngine;
+﻿using PetCarrier.Crate;
+using PetCarrier.Creature;
+using UnityEngine;
 
 namespace PetCarrier.Components
 {

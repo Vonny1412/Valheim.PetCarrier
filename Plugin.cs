@@ -3,6 +3,8 @@ using BepInEx.Logging;
 using HarmonyLib;
 using Jotunn.Managers;
 using Jotunn.Utils;
+using PetCarrier.Crate;
+using System.Linq;
 
 namespace PetCarrier
 {

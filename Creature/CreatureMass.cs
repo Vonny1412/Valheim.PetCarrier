@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
 
-namespace PetCarrier
+namespace PetCarrier.Creature
 {
     internal static class CreatureMass
     {

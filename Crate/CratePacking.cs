@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace PetCarrier
+namespace PetCarrier.Crate
 {
     internal static class CratePacking
     {
@@ -384,8 +384,6 @@ namespace PetCarrier
                 player?.Message(MessageHud.MessageType.Center, Plugin.Constants.TranslationKey_MessageCannotPack);
                 return false;
             }
-
-            return true;
 
             return true;
         }

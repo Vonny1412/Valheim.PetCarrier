@@ -1,5 +1,7 @@
 ﻿using HarmonyLib;
 using PetCarrier.Components;
+using PetCarrier.Crate;
+using PetCarrier.Creature;
 using System.Collections.Generic;
 using UnityEngine;
 

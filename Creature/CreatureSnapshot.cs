@@ -1,8 +1,9 @@
 ﻿using Jotunn.Managers;
+using PetCarrier.Crate;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace PetCarrier
+namespace PetCarrier.Creature
 {
     internal static class CreatureSnapshot
     {

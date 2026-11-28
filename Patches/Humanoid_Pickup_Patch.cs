@@ -1,4 +1,5 @@
 ﻿using HarmonyLib;
+using PetCarrier.Crate;
 using UnityEngine;
 
 namespace PetCarrier.Patches
